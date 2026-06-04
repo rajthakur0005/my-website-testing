@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us | Small Business Alliance Washington</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#fff;
+    color:#081C3A;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+}
+
+:root{
+    --navy:#081C3A;
+    --red:#B91C1C;
+    --dark:#061427;
+    --light:#F8FAFC;
+    --text:#6B7280;
+}
+
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:9999;
+    background:rgba(255,255,255,0.96);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(0,0,0,0.05);
+}
+
+.nav-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:16px 0;
+    position:relative;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+
+.logo h2{
+    font-size:20px;
+    line-height:1.2;
+    color:var(--navy);
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:35px;
+    margin-left:auto;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:32px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--navy);
+    font-weight:600;
+    transition:.3s;
+    position:relative;
+}
+
+.nav-links a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0%;
+    height:2px;
+    background:var(--red);
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--red);
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.nav-btn{
+    padding:15px 28px;
+    border-radius:14px;
+    text-decoration:none;
+    background:linear-gradient(
+        135deg,
+        var(--navy),
+        var(--red)
+    );
+    color:white;
+    font-weight:700;
+    transition:.4s;
+    white-space:nowrap;
+}
+
+.nav-btn:hover{
+    transform:translateY(-3px);
+}
+
+/* TOGGLE */
+
+.menu-toggle{
+    display:none;
+    font-size:34px;
+    cursor:pointer;
+    color:var(--navy);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:992px){
+
+.menu-toggle{
+    display:block;
+}
+
+.nav-right{
+    position:absolute;
+    top:100%;
+    right:0;
+    width:100%;
+    background:white;
+    flex-direction:column;
+    align-items:flex-start;
+    padding:25px;
+    gap:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+    display:none;
+}
+
+.nav-right.active{
+    display:flex;
+}
+
+.nav-links{
+    flex-direction:column;
+    width:100%;
+    align-items:flex-start;
+    gap:20px;
+}
+
+.nav-links a{
+    width:100%;
+    padding-bottom:10px;
+    border-bottom:1px solid #eee;
+}
+
+.nav-btn{
+    width:100%;
+    text-align:center;
+}
+
+}
+
+/* =========================
+   HERO
+========================= */
+
+.contact-hero{
+    padding:220px 0 140px;
+    text-align:center;
+
+    background:
+    linear-gradient(
+    rgba(6,20,39,.88),
+    rgba(8,28,58,.92)
+    ),
+
+    url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=2070&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+}
+
+.contact-hero span{
+    color:#dbeafe;
+    letter-spacing:2px;
+    font-size:14px;
+    font-weight:700;
+}
+
+.contact-hero h1{
+    font-size:72px;
+    color:white;
+    margin:20px 0;
+    font-family:'Merriweather',serif;
+}
+
+.contact-hero p{
+    max-width:800px;
+    margin:auto;
+    color:#d1d5db;
+    line-height:2;
+    font-size:18px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-section{
+    padding:120px 0;
+    background:#fff;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:380px 1fr;
+    gap:50px;
+}
+
+/* LEFT */
+
+.contact-info{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.info-card{
+    background:#F8FAFC;
+    padding:35px;
+    border-radius:24px;
+    border-left:4px solid var(--red);
+}
+
+.info-card h3{
+    color:var(--navy);
+    margin-bottom:12px;
+}
+
+.info-card p{
+    color:var(--text);
+    line-height:1.8;
+}
+
+/* RIGHT */
+
+.contact-form-box{
+    background:white;
+    border-radius:30px;
+    padding:50px;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.contact-form-box h2{
+    color:var(--navy);
+    margin-bottom:30px;
+    font-size:40px;
+    font-family:'Merriweather',serif;
+}
+
+.contact-form{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:18px;
+    border:1px solid #dbe4f0;
+    border-radius:14px;
+    outline:none;
+    font-size:15px;
+}
+
+.contact-form textarea{
+    grid-column:span 2;
+    height:180px;
+    resize:none;
+}
+
+.contact-form button{
+    grid-column:span 2;
+
+    border:none;
+    padding:18px;
+    border-radius:14px;
+
+    color:white;
+    font-weight:700;
+    cursor:pointer;
+
+    background:linear-gradient(
+    135deg,
+    var(--navy),
+    var(--red)
+    );
+}
+
+/* =========================
+   MAP
+========================= */
+
+.map-section iframe{
+    width:100%;
+    height:500px;
+    border:none;
+}
+
+/* =========================
+   FAQ
+========================= */
+
+.faq-section{
+    padding:120px 0;
+    background:#F8FAFC;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.section-title span{
+    color:var(--red);
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.section-title h2{
+    margin-top:15px;
+    font-size:54px;
+    color:var(--navy);
+    font-family:'Merriweather',serif;
+}
+
+.faq-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.faq-card{
+    background:white;
+    padding:30px;
+    border-radius:22px;
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+}
+
+.faq-card h3{
+    color:var(--navy);
+    margin-bottom:15px;
+}
+
+.faq-card p{
+    color:var(--text);
+    line-height:1.8;
+}
+
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#061427;
+    color:white;
+    padding:60px 0px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:50px;
+}
+
+.footer-grid h3{
+    margin-bottom:20px;
+}
+
+.footer-grid p,
+.footer-grid a{
+    color:#cbd5e1;
+    line-height:2;
+    text-decoration:none;
+}
+
+.copyright{
+    margin-top:50px;
+    border-top:1px solid rgba(255,255,255,0.1);
+    padding-top:25px;
+    text-align:center;
+    color:#94a3b8;
+}
+
+
+/* =========================
+   CTA
+========================= */
+
+.contact-cta{
+    padding:120px 0;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+    rgba(6,20,39,.90),
+    rgba(8,28,58,.92)
+    ),
+
+    url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=2070&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+}
+
+.contact-cta h2{
+    color:white;
+    font-size:60px;
+    margin-bottom:20px;
+    font-family:'Merriweather',serif;
+}
+
+.contact-cta p{
+    max-width:750px;
+    margin:auto;
+    color:#d1d5db;
+    line-height:2;
+    margin-bottom:35px;
+}
+
+.cta-btn{
+    display:inline-block;
+    text-decoration:none;
+    padding:18px 36px;
+    border-radius:16px;
+    color:white;
+    font-weight:700;
+
+    background:linear-gradient(
+    135deg,
+    var(--navy),
+    var(--red)
+    );
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:992px){
+
+.contact-grid{
+    grid-template-columns:1fr;
+}
+
+.contact-form{
+    grid-template-columns:1fr;
+}
+
+.contact-form textarea,
+.contact-form button{
+    grid-column:span 1;
+}
+
+.faq-grid{
+    grid-template-columns:1fr;
+}
+
+.contact-hero h1{
+    font-size:52px;
+}
+
+.section-title h2{
+    font-size:42px;
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-hero{
+    padding:180px 0 100px;
+}
+
+.contact-hero h1{
+    font-size:38px;
+}
+
+.contact-section,
+.faq-section,
+.contact-cta{
+    padding:80px 0;
+}
+
+.contact-form-box{
+    padding:30px;
+}
+
+.contact-form-box h2{
+    font-size:30px;
+}
+
+.contact-cta h2{
+    font-size:34px;
+}
+
+.section-title h2{
+    font-size:34px;
+}
+
+.map-section iframe{
+    height:350px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- =========================
+   NAVBAR
+========================= -->
+
+<nav class="navbar">
+
+<div class="container nav-inner">
+
+    <!-- LOGO -->
+    <div class="logo">
+
+            <img src="images/logo-sbaw.png" alt="logo">
+
+        
+
+    </div>
+
+    <!-- MOBILE TOGGLE -->
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+
+    <!-- MENU -->
+    <div class="nav-right" id="navMenu">
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="#">Membership</a>
+            <a href="#">Events</a>
+            <a href="team.html">Our Team</a>
+            <a href="#">Contact</a>
+             <a href="regform.html">Register</a>
+
+        </div>
+
+        <a href="#" class="nav-btn open-popup">
+            Join Alliance
+        </a>
+
+    </div>
+
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="contact-hero">
+
+<div class="container">
+
+<span>CONTACT US</span>
+
+<h1>Get In Touch</h1>
+
+<p>
+We're here to support entrepreneurs, business owners,
+and community leaders across Washington. Reach out
+to us with your questions, ideas, or partnership opportunities.
+</p>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact-section">
+
+<div class="container">
+
+<div class="contact-grid">
+
+<!-- LEFT -->
+
+<div class="contact-info">
+
+<div class="info-card">
+<h3>Email Us</h3>
+<p>info@sbawashington.org</p>
+</div>
+
+<div class="info-card">
+<h3>Call Us</h3>
+<p>+1 (206) 123-4567</p>
+</div>
+
+<div class="info-card">
+<h3>Visit Our Office</h3>
+<p>
+Seattle, Washington<br>
+United States
+</p>
+</div>
+
+<div class="info-card">
+<h3>Business Hours</h3>
+<p>
+Monday - Friday<br>
+9:00 AM – 5:00 PM
+</p>
+</div>
+
+</div>
+
+<!-- RIGHT -->
+
+<div class="contact-form-box">
+
+<h2>Send Us A Message</h2>
+
+<form class="contact-form">
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email Address">
+
+<input type="text" placeholder="Phone Number">
+
+<input type="text" placeholder="Subject">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MAP -->
+
+<section class="map-section">
+
+<iframe
+src="https://maps.google.com/maps?q=Seattle&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="faq-section">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>HELP CENTER</span>
+
+<h2>Frequently Asked Questions</h2>
+
+</div>
+
+<div class="faq-grid">
+
+<div class="faq-card">
+<h3>How can I become a member?</h3>
+<p>
+You can apply online through our membership form
+and become part of our growing business community.
+</p>
+</div>
+
+<div class="faq-card">
+<h3>Do you host networking events?</h3>
+<p>
+Yes, we organize workshops, networking sessions,
+and community events throughout the year.
+</p>
+</div>
+
+<div class="faq-card">
+<h3>Can non-business owners join?</h3>
+<p>
+Community supporters, professionals, and partners
+are welcome to connect with our organization.
+</p>
+</div>
+
+<div class="faq-card">
+<h3>How can I volunteer?</h3>
+<p>
+Contact our team through the form above and let us
+know how you would like to contribute.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section class="contact-cta">
+
+<div class="container">
+
+<h2>
+Let's Build Stronger Businesses Together
+</h2>
+
+<p>
+Join a growing network of entrepreneurs, community
+leaders, and professionals dedicated to helping
+small businesses succeed.
+</p>
+
+<a href="#" class="cta-btn">
+Join Alliance
+</a>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+
+<h3>Small Business Alliance Washington</h3>
+
+<p>
+Empowering entrepreneurs and supporting
+communities through collaboration and growth.
+</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<p><a href="index.html">Home</a></p>
+<p><a href="about.html">About</a></p>
+<p><a href="#">Events</a></p>
+<p><a href="#">Membership</a></p>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>Email: info@example.com</p>
+<p>Phone: +1 234 567 890</p>
+<p>Washington, USA</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+© 2025 Small Business Alliance Washington
+
+</div>
+
+</div>
+
+</footer>
+
+<script>
+/* =========================
+   MOBILE MENU TOGGLE
+========================= */
+
+const menuToggle = document.getElementById('menuToggle');
+const navMenu = document.getElementById('navMenu');
+
+menuToggle.addEventListener('click', () => {
+    navMenu.classList.toggle('active');
+});
+
+
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+    });
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Small Business Alliance Washington</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#fff;
+    color:#081C3A;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+}
+
+:root{
+    --navy:#081C3A;
+    --navy2:#102B5C;
+    --dark:#061427;
+    --white:#ffffff;
+    --light:#F5F7FA;
+    --red:#B91C1C;
+    --text:#6B7280;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:999;
+    background:rgba(255,255,255,0.96);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(0,0,0,0.05);
+}
+
+.nav-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+
+.logo h2{
+    font-size:20px;
+    line-height:1.2;
+    color:var(--navy);
+}
+
+.nav-links{
+    display:flex;
+    gap:35px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--navy);
+    font-weight:600;
+    transition:.3s;
+    position:relative;
+}
+
+.nav-links a::after{
+    content:'';
+    position:absolute;
+    width:0%;
+    height:2px;
+    background:var(--red);
+    left:0;
+    bottom:-7px;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--red);
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.nav-btn {
+    padding: 15px 28px;
+    border-radius: 14px;
+    text-decoration: none;
+    background: linear-gradient(    135deg,    var(--navy),    var(--red)    );
+    color: white;
+    font-weight: 700;
+    transition: .4s;
+}
+
+.nav-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+/* =========================
+   TEAM HERO
+========================= */
+
+.team-hero{
+    padding:180px 0 120px;
+    text-align:center;
+
+    background:
+    linear-gradient(
+    rgba(6,20,39,.88),
+    rgba(8,28,58,.92)
+    ),
+    url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=2070&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+}
+
+.team-hero span{
+    color:#fff;
+    letter-spacing:3px;
+    font-size:14px;
+    font-weight:700;
+}
+
+.team-hero h1{
+    font-size:72px;
+    color:#fff;
+    margin:20px 0;
+    font-family:'Merriweather',serif;
+}
+
+.team-hero p{
+    max-width:800px;
+    margin:auto;
+    color:#d1d5db;
+    line-height:2;
+}
+
+
+/* =========================
+   TEAM SECTION
+========================= */
+
+.team-section{
+    padding:120px 0;
+    background:#F8FAFC;
+}
+
+/* Heading */
+
+.team-title{
+    text-align:center;
+    max-width:900px;
+    margin:0 auto 70px;
+}
+
+.team-title span{
+    display:inline-block;
+    color:#B91C1C;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+.team-title h2{
+    font-size:54px;
+    color:#081C3A;
+    margin-bottom:20px;
+    font-family:'Merriweather', serif;
+    line-height:1.2;
+}
+
+.team-title p{
+    color:#6B7280;
+    font-size:18px;
+    line-height:1.9;
+    max-width:800px;
+    margin:auto;
+}
+
+/* Grid */
+
+.team-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+/* Card */
+
+.team-card{
+    background:#fff;
+    border-radius:25px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+    transition:.4s;
+}
+
+.team-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.10);
+}
+
+.team-card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+    display:block;
+}
+
+.team-info{
+    padding:25px;
+    text-align:center;
+}
+
+.team-info h3{
+    font-size:24px;
+    color:#081C3A;
+    margin-bottom:8px;
+}
+
+.team-info span{
+    display:block;
+    color:#B91C1C;
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.team-info p{
+    color:#6B7280;
+    line-height:1.8;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:992px){
+
+    .team-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .team-title h2{
+        font-size:42px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .team-section{
+        padding:80px 0;
+    }
+
+    .team-grid{
+        grid-template-columns:1fr;
+    }
+
+    .team-title{
+        margin-bottom:50px;
+    }
+
+    .team-title h2{
+        font-size:34px;
+    }
+
+    .team-title p{
+        font-size:16px;
+    }
+
+    .team-card img{
+        height:350px;
+    }
+
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:9999;
+    background:rgba(255,255,255,0.96);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(0,0,0,0.05);
+}
+
+.nav-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:16px 0;
+    position:relative;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:14px;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+
+.logo h2{
+    font-size:20px;
+    line-height:1.2;
+    color:var(--navy);
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:35px;
+    margin-left:auto;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:32px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--navy);
+    font-weight:600;
+    transition:.3s;
+    position:relative;
+}
+
+.nav-links a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0%;
+    height:2px;
+    background:var(--red);
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--red);
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.nav-btn{
+    padding:15px 28px;
+    border-radius:14px;
+    text-decoration:none;
+    background:linear-gradient(
+        135deg,
+        var(--navy),
+        var(--red)
+    );
+    color:white;
+    font-weight:700;
+    transition:.4s;
+    white-space:nowrap;
+}
+
+.nav-btn:hover{
+    transform:translateY(-3px);
+}
+
+/* TOGGLE */
+
+.menu-toggle{
+    display:none;
+    font-size:34px;
+    cursor:pointer;
+    color:var(--navy);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:992px){
+
+.menu-toggle{
+    display:block;
+}
+
+.nav-right{
+    position:absolute;
+    top:100%;
+    right:0;
+    width:100%;
+    background:white;
+    flex-direction:column;
+    align-items:flex-start;
+    padding:25px;
+    gap:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+    display:none;
+}
+
+.nav-right.active{
+    display:flex;
+}
+
+.nav-links{
+    flex-direction:column;
+    width:100%;
+    align-items:flex-start;
+    gap:20px;
+}
+
+.nav-links a{
+    width:100%;
+    padding-bottom:10px;
+    border-bottom:1px solid #eee;
+}
+
+.nav-btn{
+    width:100%;
+    text-align:center;
+}
+
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#061427;
+    color:white;
+    padding:60px 0px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:50px;
+}
+
+.footer-grid h3{
+    margin-bottom:20px;
+}
+
+.footer-grid p,
+.footer-grid a{
+    color:#cbd5e1;
+    line-height:2;
+    text-decoration:none;
+}
+
+.copyright{
+    border-top:1px solid rgba(255,255,255,0.1);
+    margin-top:50px;
+    padding-top:25px;
+    text-align:center;
+    color:#94a3b8;
+}
+</style>
+
+<!-- =========================
+   NAVBAR
+========================= -->
+
+<nav class="navbar">
+
+<div class="container nav-inner">
+
+    <!-- LOGO -->
+    <div class="logo">
+
+        <img src="images/logo-sbaw.png" alt="logo">
+
+        
+
+    </div>
+
+    <!-- MOBILE TOGGLE -->
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+
+    <!-- MENU -->
+    <div class="nav-right" id="navMenu">
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="#">Membership</a>
+            <a href="#">Events</a>
+            <a href="team.html">Our Team</a>
+            <a href="contact.html">Contact</a>
+           
+
+        </div>
+
+        <a href="#" class="nav-btn open-popup">
+            Join Alliance
+        </a>
+
+    </div>
+
+</div>
+
+</nav>
+
+<!-- =========================
+   TEAM HERO
+========================= -->
+
+<section class="team-hero">
+
+<div class="container">
+
+<span>OUR TEAM</span>
+
+<h1>
+Meet Our Leadership Team
+</h1>
+
+<p>
+Dedicated leaders, entrepreneurs, and community advocates
+working together to strengthen small businesses across Washington.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+   TEAM SECTION
+========================= -->
+
+<section class="team-section">
+
+    <div class="container">
+
+        <div class="team-title">
+
+            <span>OUR LEADERSHIP</span>
+
+            <h2>Meet Our Executive Team</h2>
+
+            <p>
+                The Small Business Alliance Washington is led by experienced
+                entrepreneurs, business leaders, and community advocates
+                dedicated to supporting small businesses, fostering innovation,
+                and creating opportunities for growth across Washington.
+            </p>
+
+        </div>
+
+        <div class="team-grid">
+
+            <!-- CARD 1 -->
+
+            <div class="team-card">
+
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=800&auto=format&fit=crop" alt="Team Member">
+
+                <div class="team-info">
+
+                    <h3>Sarah Johnson</h3>
+
+                    <span>Vice President</span>
+
+                    <p>
+                        Supporting business growth, partnerships,
+                        and community leadership initiatives.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- CARD 2 -->
+
+            <div class="team-card">
+
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=800&auto=format&fit=crop" alt="Team Member">
+
+                <div class="team-info">
+
+                    <h3>Michael Carter</h3>
+
+                    <span>Secretary</span>
+
+                    <p>
+                        Managing organizational operations,
+                        communications, and strategic planning.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- CARD 3 -->
+
+            <div class="team-card">
+
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=800&auto=format&fit=crop" alt="Team Member">
+
+                <div class="team-info">
+
+                    <h3>Emma Wilson</h3>
+
+                    <span>Treasurer</span>
+
+                    <p>
+                        Leading financial planning, budgeting,
+                        and sustainability efforts.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- CARD 4 -->
+
+            <div class="team-card">
+
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=800&auto=format&fit=crop" alt="Team Member">
+
+                <div class="team-info">
+
+                    <h3>Daniel Smith</h3>
+
+                    <span>Board Director</span>
+
+                    <p>
+                        Building partnerships and supporting
+                        business development programs.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+
+<h3>Small Business Alliance Washington</h3>
+
+<p>
+Empowering entrepreneurs and supporting
+communities through collaboration and growth.
+</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<p><a href="#">Home</a></p>
+<p><a href="#">About</a></p>
+<p><a href="#">Events</a></p>
+<p><a href="#">Membership</a></p>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>Email: info@example.com</p>
+<p>Phone: +1 234 567 890</p>
+<p>Washington, USA</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+© 2025 Small Business Alliance Washington
+
+</div>
+
+</div>
+
+</footer>

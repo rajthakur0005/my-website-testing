@@ -1,0 +1,1366 @@
+
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Small Business Alliance Washington</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+
+
+
+
+
+
+</head>
+<body>
+
+
+
+
+
+
+
+
+<!-- =========================
+   NAVBAR
+========================= -->
+
+<nav class="navbar">
+
+<div class="container nav-inner">
+
+    <!-- LOGO -->
+    <div class="logo">
+
+        <img src="images/logo-sbaw.png" alt="logo">
+
+        
+
+    </div>
+
+    <!-- MOBILE TOGGLE -->
+    <div class="menu-toggle" id="menuToggle">
+        ☰
+    </div>
+
+    <!-- MENU -->
+    <div class="nav-right" id="navMenu">
+
+        <div class="nav-links">
+
+            <a href="#">Home</a>
+            <a href="about.html">About</a>
+            <a href="#">Membership</a>
+            <a href="#">Events</a>
+            <a href="team.html">Our Team</a>
+            <a href="contact.html">Contact</a>
+			  <a href="regform.html">Register</a>
+           
+
+        </div>
+
+        <a href="#register" class="nav-btn open-popup">
+            Join Alliance
+        </a>
+
+    </div>
+
+</div>
+
+</nav>
+
+
+<!-- =========================
+   HERO
+========================= -->
+
+<section class="hero">
+
+<div class="container hero-wrapper">
+
+<div class="hero-content">
+
+<h1>
+Empowering <span>Washington’s</span>
+Small Businesses
+</h1>
+
+<p>
+Supporting entrepreneurs, startups, and local businesses
+through networking, advocacy, education, and community growth.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#register" class="primary-btn open-popup">
+Join Community
+</a>
+
+<a href="about.html" class="secondary-btn">
+Learn More
+</a>
+
+</div>
+
+</div>
+
+<div class="search-box">
+
+    <h3>Search Members & Businesses</h3>
+
+    <div class="search-input">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search businesses or members..."
+            onkeyup="searchMembers()"
+        >
+
+        <button onclick="searchMembers()">⌕</button>
+
+    </div>
+
+    <p>
+        Discover local businesses, explore opportunities,
+        and connect with professionals across Washington.
+    </p>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>The Voice of Small Businesses</h2>
+
+<p>
+Supporting communities through business collaboration and leadership.
+</p>
+
+</div>
+
+<div class="about-grid">
+
+<img src="images/about1.jfif">
+
+<div class="about-content">
+
+<h3>
+Building Stronger Business Communities
+</h3>
+
+<p>
+Small Business Alliance Washington helps entrepreneurs
+and organizations connect, grow, and thrive together.
+</p>
+
+<p>
+We provide networking opportunities, workshops,
+community support, and advocacy programs for local businesses.
+</p>
+
+<a href="#register" class="about-primary-btn open-popup">
+Become a Member
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+   MEMBER REGISTRATION
+========================= -->
+
+<section class="member-register-section" id="register">
+
+    <div class="container">
+
+        <div class="member-register-wrapper">
+
+            <div class="member-register-header">
+
+                <span>JOIN OUR COMMUNITY</span>
+
+                <h2>
+                    Become A Member
+                </h2>
+				
+
+                <p>
+                    Register today and become part of our growing community,
+                    connect with members, events, business opportunities,
+                    and community programs.
+                </p>
+
+            </div>
+
+            <div class="member-register-card">
+
+                <!-- Full Name -->
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Full Name"
+                >
+
+                <!-- Phone Number -->
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Phone Number"
+                >
+
+                <!-- Email -->
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Email Address"
+                >
+
+                <!-- Occupation -->
+                <input
+                    type="text"
+                    id="occupation"
+                    placeholder="Occupation / Profession"
+                >
+
+                <!-- Password -->
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Create Password"
+                >
+
+                <button onclick="registerUser()">
+                    Register Member
+                </button>
+
+                <p id="msg"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="community-section">
+
+<div class="container">
+
+    <!-- SECTION HEADING -->
+
+    <div class="section-title">
+
+        <span>COMMUNITY IMPACT</span>
+
+        <h2>
+            Building Stronger Communities
+        </h2>
+
+        <p>
+            Supporting entrepreneurs, strengthening local communities,
+            and creating opportunities for long-term growth.
+        </p>
+
+    </div>
+
+    <!-- CONTENT -->
+
+    <div class="community-grid">
+
+        <div class="community-content">
+
+            <h3>
+                Empowering Communities Through Collaboration
+            </h3>
+
+         
+
+            <p>
+                The Small Business Alliance Washington is dedicated to helping
+                entrepreneurs, immigrant business owners, and local communities
+                grow through education, networking, mentorship, and advocacy.
+            </p>
+
+            <p>
+                Together we create opportunities, build partnerships, and support
+                small businesses in achieving long-term success while strengthening
+                communities across Washington.
+            </p>
+
+            <a href="#register" class="community-primary-btn">
+                Join Our Network
+            </a>
+
+        </div>
+
+        <div class="community-image">
+            <img src="images/about2.jfif" alt="Community Support">
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- =========================
+   ABOUT INFO SECTION
+========================= -->
+
+<section class="about-info-section">
+
+<div class="container">
+
+<!-- TOP CONTENT -->
+
+<div class="about-top">
+
+<span class="about-mini-title">
+Small Business Alliance Washington
+</span>
+
+<h2>
+About Us
+</h2>
+
+<p>
+The Small Business Alliance is a non-profit organization
+dedicated to empowering entrepreneurs and immigrant
+business owners through networking, mentorship,
+leadership development, and business support programs.
+We aim to create opportunities and help businesses
+grow stronger together.
+</p>
+
+</div>
+
+<!-- CARDS -->
+
+<div class="about-cards-grid">
+
+<!-- CARD 1 -->
+
+<div class="about-card">
+
+<img src="images/mission1.jfif">
+
+<div class="about-card-content">
+
+<div class="icon-circle">
+✓
+</div>
+
+<h3>Mission</h3>
+
+<p>
+To unite and empower small businesses by advocating
+for their rights, creating opportunities, building
+strong partnerships, and supporting community growth.
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="about-card">
+
+<img src="images/vision1.jfif">
+
+<div class="about-card-content">
+
+<div class="icon-circle">
+👁
+</div>
+
+<h3>Vision</h3>
+
+<p>
+To protect, support, and grow small businesses by
+working together with government, organizations,
+and our community members.
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="about-card">
+
+<img src="images/leadership1.jfif">
+
+<div class="about-card-content">
+
+<div class="icon-circle">
+★
+</div>
+
+<h3>Our Leadership</h3>
+
+<p>
+Our leadership team focuses on building relationships,
+encouraging innovation, and helping businesses connect
+with opportunities and resources.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="stats">
+
+    <div class="stat-box" onclick="openModal()">
+        <div class="stat-icon">👥</div>
+        <h3>Members</h3>
+        <span id="memberCount">0</span>
+    </div>
+
+    <div class="stat-box">
+        <div class="stat-icon">🎉</div>
+        <h3>Events</h3>
+        <span id="eventCount">0</span>
+    </div>
+
+    <div class="stat-box">
+        <div class="stat-icon">📄</div>
+        <h3>Activities</h3>
+        <span id="activityCount">0</span>
+    </div>
+
+    <div class="stat-box">
+        <div class="stat-icon">📰</div>
+        <h3>News</h3>
+        <span id="newsCount">0</span>
+    </div>
+
+</section>
+
+<!-- =========================
+   REFUGEE SECTION
+========================= -->
+
+<section class="refugee-section">
+
+<div class="container">
+
+<div class="refugee-grid">
+
+<!-- LEFT CONTENT -->
+
+<div class="refugee-content">
+
+<span class="section-tag">
+COMMUNITY SUPPORT
+</span>
+
+<h2>
+Who is a Refugee and Immigrant?
+</h2>
+
+<div class="red-line"></div>
+
+<p>
+According to the UNHCR, refugees are people who have
+been forced to flee their home country due to persecution,
+conflict, violence, or other circumstances that have
+seriously disturbed public order.
+</p>
+
+<p>
+They are entitled to international protection under
+international refugee instruments and humanitarian laws.
+</p>
+
+<p>
+An immigrant is a person who travels to a new country
+to settle there permanently with the intention of building
+a better future, creating opportunities, and supporting
+their family and community.
+</p>
+
+<a href="#register" class="refugee-primary-btn">
+Join Our Community
+</a>
+
+</div>
+
+<!-- RIGHT IMAGE -->
+
+<div class="refugee-image">
+
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?q=80&w=1974&auto=format&fit=crop">
+
+
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EVENTS -->
+
+<section class="events">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>Upcoming Events</h2>
+
+<p>
+Join business workshops and community networking events.
+</p>
+
+</div>
+
+<div class="events-grid">
+
+<div class="event-card">
+
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=2070&auto=format&fit=crop">
+
+<div class="event-content">
+
+<span>March 18, 2025</span>
+
+<h3>Business Leadership Summit</h3>
+
+<p>
+Meet entrepreneurs and industry experts from Washington.
+</p>
+
+<a href="#" class="event-btn">
+Register Event
+</a>
+
+</div>
+
+</div>
+
+<div class="event-card">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop">
+
+<div class="event-content">
+
+<span>April 12, 2025</span>
+
+<h3>Community Networking Night</h3>
+
+<p>
+Expand your network and connect with business leaders.
+</p>
+
+<a href="#" class="event-btn">
+Reserve Seat
+</a>
+
+</div>
+
+</div>
+
+<div class="event-card">
+
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1974&auto=format&fit=crop">
+
+<div class="event-content">
+
+<span>May 05, 2025</span>
+
+<h3>Startup Growth Workshop</h3>
+
+<p>
+Learn strategies to scale and grow your business.
+</p>
+
+<a href="#" class="event-btn">
+Join Workshop
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonials">
+
+<div class="container">
+
+<div class="section-title">
+
+<h2>What Members Say</h2>
+
+<p>
+Hear from entrepreneurs and professionals in our alliance.
+</p>
+
+</div>
+
+<div class="testimonial-grid">
+
+<div class="testimonial-card">
+
+<p>
+"The alliance gave us opportunities to connect
+with local business owners and grow our network."
+</p>
+
+<h4>— Michael Carter</h4>
+
+</div>
+
+<div class="testimonial-card">
+
+<p>
+"Professional events, valuable workshops,
+and an amazing business community."
+</p>
+
+<h4>— Sarah Johnson</h4>
+
+</div>
+
+<div class="testimonial-card">
+
+<p>
+"A trusted organization supporting businesses
+across Washington."
+</p>
+
+<h4>— Daniel Smith</h4>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter">
+
+<div class="container newsletter-box">
+
+<div class="newsletter-content">
+
+<h2>
+Stay Connected With The Alliance
+</h2>
+
+<p>
+Get updates about events, opportunities,
+and community programs.
+</p>
+
+</div>
+
+<form class="newsletter-form">
+
+<input type="email" placeholder="Enter Your Email">
+
+<button>
+Subscribe
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+
+<h3>Small Business Alliance Washington</h3>
+
+<p>
+Empowering entrepreneurs and supporting
+communities through collaboration and growth.
+</p>
+
+</div>
+
+<div>
+
+<h3>Quick Links</h3>
+
+<p><a href="index.html">Home</a></p>
+<p><a href="about.html">About</a></p>
+<p><a href="#">Events</a></p>
+<p><a href="#">Membership</a></p>
+
+</div>
+
+<div>
+
+<h3>Contact</h3>
+
+<p>Email: info@example.com</p>
+<p>Phone: +1 234 567 890</p>
+<p>Washington, USA</p>
+
+</div>
+
+</div>
+
+<div class="copyright">
+
+© 2025 Small Business Alliance Washington
+
+</div>
+
+</div>
+
+</footer>
+
+<!-- MODAL -->
+
+<div class="modal" id="modal">
+
+<div class="modal-content">
+
+<div class="close-btn" onclick="closeModal()">
+×
+</div>
+
+<h2 style="margin-bottom:30px;color:#5e1020;">
+Community Members
+</h2>
+
+<div id="modalBody"></div>
+
+</div>
+
+</div>
+
+<!-- =========================
+WELCOME LOGIN MODAL
+========================= -->
+
+<div class="welcome-modal" id="welcomeModal">
+
+    <div class="welcome-box">
+
+        <!-- CLOSE BUTTON -->
+        <span class="close-modal" onclick="closeWelcomeModal()">
+            ×
+        </span>
+
+        
+
+        <!-- TITLE -->
+        <h1>Login</h1>
+<p class="modal-subtitle">
+Welcome to Small Business Alliance Washington
+</p>
+        <!-- FORM -->
+        <div class="login-form">
+
+            <label>Email Address</label>
+
+            <input
+                type="email"
+                placeholder="Enter Email"
+                id="loginEmail"
+            >
+
+            <label>Password</label>
+
+            <input
+                type="password"
+                placeholder="Enter Password"
+                id="loginPassword"
+            >
+
+            <button onclick="loginUser()">
+                Submit
+            </button>
+
+        </div>
+
+        <!-- EXTRA -->
+        <div class="modal-extra">
+
+            <a href="#">
+                Forgot your password?
+            </a>
+
+            <hr>
+
+            <p onclick="scrollToRegister()">
+                Create a new account
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<script>
+
+/* =========================
+   MOBILE MENU TOGGLE
+========================= */
+
+const menuToggle = document.getElementById('menuToggle');
+const navMenu = document.getElementById('navMenu');
+
+menuToggle.addEventListener('click', () => {
+    navMenu.classList.toggle('active');
+});
+
+
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+    });
+});
+
+</script>
+
+
+
+<script>
+/* =========================
+DATABASE
+========================= */
+
+let users = [];
+/* =========================
+PAGE LOAD
+========================= */
+
+window.addEventListener("load", async () => {
+
+    await loadMembers();
+
+    updateStats();
+
+    document.getElementById("welcomeModal")
+        .style.display = "flex";
+
+});
+/* =========================
+REGISTER USER
+========================= */
+
+async function registerUser() {
+
+    let name =
+        document.getElementById("name").value;
+
+    let phone =
+        document.getElementById("phone").value;
+
+    let email =
+        document.getElementById("email").value;
+
+    let occupation =
+        document.getElementById("occupation").value;
+
+    let password =
+        document.getElementById("password").value;
+
+    let msg =
+        document.getElementById("msg");
+
+    if (
+        !name ||
+        !phone ||
+        !email ||
+        !occupation ||
+        !password
+    ) {
+
+        msg.innerHTML = "Please fill all fields";
+        msg.className = "error";
+
+        return;
+    }
+
+    let existingUser = users.find(
+        user => user.email === email
+    );
+
+    if (existingUser) {
+
+        msg.innerHTML = "Email already exists";
+        msg.className = "error";
+
+        return;
+    }
+
+    let newUser = {
+
+        id: Date.now(),
+        name,
+        phone,
+        email,
+        occupation,
+        password
+
+    };
+
+ const { collection, addDoc } =
+window.firebaseFunctions;
+
+await addDoc(
+    collection(window.db, "members"),
+    newUser
+);
+
+    msg.innerHTML =
+        "Registration Successful";
+
+    msg.className = "success";
+
+    document.getElementById("name").value = "";
+    document.getElementById("phone").value = "";
+    document.getElementById("email").value = "";
+    document.getElementById("occupation").value = "";
+    document.getElementById("password").value = "";
+
+await loadMembers();
+}
+
+/* =========================
+UPDATE STATS
+========================= */
+
+function updateStats() {
+
+    // Members
+
+    let memberCount =
+        document.getElementById("memberCount");
+
+    if (memberCount) {
+
+        memberCount.innerText =
+            users.length;
+
+    }
+
+    // Events
+
+    let eventCards =
+        document.querySelectorAll(
+            ".community-card"
+        );
+
+    let eventCount =
+        document.getElementById(
+            "eventCount"
+        );
+
+    if (eventCount) {
+
+        eventCount.innerText =
+            eventCards.length / 2;
+
+    }
+
+    // Activities
+
+    let activityCards =
+        document.querySelectorAll(
+            ".feature-card"
+        );
+
+    let activityCount =
+        document.getElementById(
+            "activityCount"
+        );
+
+    if (activityCount) {
+
+        activityCount.innerText =
+            activityCards.length;
+
+    }
+
+    // News
+
+    let newsCards =
+        document.querySelectorAll(
+            ".news-card"
+        );
+
+    let newsCount =
+        document.getElementById(
+            "newsCount"
+        );
+
+    if (newsCount) {
+
+        newsCount.innerText =
+            newsCards.length;
+
+    }
+
+}
+
+/* =========================
+SEARCH MEMBERS
+========================= */
+
+function searchMembers() {
+
+    let input =
+        document
+        .getElementById(
+            "searchInput"
+        )
+        .value
+        .toLowerCase();
+
+    let filteredUsers =
+        users.filter(user =>
+
+            user.name
+            .toLowerCase()
+            .includes(input)
+
+            ||
+
+            user.email
+            .toLowerCase()
+            .includes(input)
+
+            ||
+
+            user.phone
+            .includes(input)
+
+            ||
+
+            user.occupation
+            .toLowerCase()
+            .includes(input)
+
+        );
+
+    openMembers(filteredUsers);
+
+}
+
+/* =========================
+OPEN MEMBERS
+========================= */
+
+function openMembers(filteredUsers) {
+
+    document.getElementById("modal")
+        .style.display = "flex";
+
+    let body =
+        document.getElementById(
+            "modalBody"
+        );
+
+    body.innerHTML = "";
+
+    if (filteredUsers.length === 0) {
+
+        body.innerHTML = `
+
+            <div class="member-card">
+                <h3>No Member Found</h3>
+            </div>
+
+        `;
+
+        return;
+    }
+
+    filteredUsers.forEach(user => {
+
+        let div =
+            document.createElement(
+                "div"
+            );
+
+        div.classList.add(
+            "member-card"
+        );
+
+        div.innerHTML = `
+
+            <h3>${user.name}</h3>
+
+            <p>
+                <strong>Phone:</strong>
+                ${user.phone}
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                ${user.email}
+            </p>
+
+            <p>
+                <strong>Occupation:</strong>
+                ${user.occupation}
+            </p>
+
+        `;
+
+        body.appendChild(div);
+
+    });
+
+}
+
+/* =========================
+OPEN MEMBER MODAL
+========================= */
+
+function openModal() {
+
+    openMembers(users);
+
+}
+
+/* =========================
+CLOSE MEMBER MODAL
+========================= */
+
+function closeModal() {
+
+    document.getElementById("modal")
+        .style.display = "none";
+
+}
+
+/* =========================
+WELCOME LOGIN MODAL
+========================= */
+
+function closeWelcomeModal() {
+
+    document.getElementById(
+        "welcomeModal"
+    ).style.display = "none";
+
+}
+
+/* =========================
+LOGIN USER
+========================= */
+
+function loginUser() {
+
+    let email =
+        document.getElementById(
+            "loginEmail"
+        ).value;
+
+    let password =
+        document.getElementById(
+            "loginPassword"
+        ).value;
+
+    let validUser =
+        users.find(user =>
+
+            user.email === email &&
+            user.password === password
+
+        );
+
+    if (validUser) {
+
+        alert(
+            "Welcome " +
+            validUser.name
+        );
+
+        closeWelcomeModal();
+
+    }
+
+    else {
+
+        alert(
+            "Invalid Email or Password"
+        );
+
+    }
+
+}
+
+/* =========================
+SCROLL TO REGISTER
+========================= */
+
+function scrollToRegister() {
+
+    closeWelcomeModal();
+
+    document
+        .getElementById(
+            "register"
+        )
+        .scrollIntoView({
+
+            behavior: "smooth"
+
+        });
+
+}
+</script>
+
+
+
+
+
+
+<script type="module">
+
+import { initializeApp }
+from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+
+import {
+getFirestore,
+collection,
+addDoc,
+getDocs
+}
+from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAlPR_W-foQYBSsGJYPpq34HfO-p8oJjug",
+  authDomain: "washingtoncommunity-dc758.firebaseapp.com",
+  projectId: "washingtoncommunity-dc758",
+  storageBucket: "washingtoncommunity-dc758.firebasestorage.app",
+  messagingSenderId: "472155036483",
+  appId: "1:472155036483:web:d83d6cd951f043a318edf6"
+};
+
+const app = initializeApp(firebaseConfig);
+
+const db = getFirestore(app);
+
+window.db = db;
+
+window.firebaseFunctions = {
+    collection,
+    addDoc,
+    getDocs
+};
+
+</script>
+
+<script>
+
+async function testFirebase(){
+
+try{
+
+const { collection, addDoc } =
+window.firebaseFunctions;
+
+await addDoc(
+collection(window.db,"members"),
+{
+name:"Test User",
+email:"test@gmail.com"
+}
+);
+
+alert("Firebase Connected");
+
+}
+catch(error){
+
+console.log(error);
+
+alert("Firebase Error");
+
+}
+
+}
+</script>
+
+<script>
+async function loadMembers() {
+
+    const { collection, getDocs } = window.firebaseFunctions;
+
+    const snapshot = await getDocs(
+        collection(window.db, "members")
+    );
+
+    users = [];
+
+    snapshot.forEach((doc) => {
+        users.push(doc.data());
+    });
+
+    console.log("Members loaded:", users);
+
+    updateStats();
+}
+</script>
+</body>
+
+
+
+
+</html>

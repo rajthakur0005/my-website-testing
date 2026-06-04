@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Alliance Registration</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+
+<style>
+/* =========================
+   ROOT VARIABLES
+========================= */
+
+:root{
+    --navy:#081C3A;
+    --navy2:#102B5C;
+    --dark:#061427;
+    --white:#ffffff;
+    --light:#F5F7FA;
+    --red:#B91C1C;
+    --text:#6B7280;
+}
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#ffffff;
+    color:var(--navy);
+    overflow-x:hidden;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    z-index:9999;
+    background:rgba(255,255,255,0.96);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(0,0,0,.05);
+}
+
+.nav-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:16px 0;
+    position:relative;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+}
+
+.logo img{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:35px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--navy);
+    font-weight:600;
+    transition:.3s;
+    position:relative;
+}
+
+.nav-links a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-6px;
+    width:0;
+    height:2px;
+    background:var(--red);
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--red);
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+.nav-btn{
+    text-decoration:none;
+    padding:15px 28px;
+    border-radius:14px;
+    background:linear-gradient(
+        135deg,
+        var(--navy),
+        var(--red)
+    );
+    color:white;
+    font-weight:700;
+    transition:.3s;
+}
+
+.nav-btn:hover{
+    transform:translateY(-3px);
+}
+
+.menu-toggle{
+    display:none;
+    font-size:34px;
+    cursor:pointer;
+    color:var(--navy);
+}
+
+/* =========================
+   REGISTER SECTION
+========================= */
+
+.register-section{
+
+    padding:140px 0 100px;
+
+    background:
+    linear-gradient(
+        rgba(8,28,58,.92),
+        rgba(6,20,39,.94)
+    ),
+    url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2070&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+}
+
+.register-box{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+
+    background:#fff;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.25);
+}
+
+/* =========================
+   LEFT PANEL
+========================= */
+
+.left-side{
+
+    background:
+    linear-gradient(
+        rgba(8,28,58,.88),
+        rgba(185,28,28,.82)
+    ),
+    url('https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1974&auto=format&fit=crop');
+
+    background-size:cover;
+    background-position:center;
+
+    color:white;
+
+    padding:70px 50px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.left-side h1{
+    font-size:52px;
+    line-height:1.2;
+    margin-bottom:25px;
+    font-family:'Merriweather',serif;
+}
+
+.left-side p{
+    color:#dbeafe;
+    font-size:17px;
+    line-height:2;
+}
+
+.left-side ul{
+    margin-top:35px;
+}
+
+.left-side ul li{
+    list-style:none;
+    margin-bottom:18px;
+    font-size:16px;
+}
+
+/* =========================
+   RIGHT PANEL
+========================= */
+
+.right-side{
+    padding:60px 50px;
+}
+
+.right-side h2{
+    font-size:40px;
+    color:var(--navy);
+    margin-bottom:10px;
+    font-family:'Merriweather',serif;
+}
+
+.right-side p{
+    color:var(--text);
+    margin-bottom:35px;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.form-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+}
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+}
+
+.form-group.full{
+    grid-column:span 2;
+}
+
+label{
+    margin-bottom:8px;
+    font-size:14px;
+    font-weight:600;
+}
+
+input,
+select{
+    padding:16px;
+    border-radius:14px;
+    border:1px solid #d1d5db;
+    background:#f8fafc;
+    outline:none;
+    transition:.3s;
+    font-size:15px;
+}
+
+input:focus,
+select:focus{
+    border-color:var(--navy);
+    background:white;
+}
+
+.checkbox-group{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.checkbox-group input{
+    width:auto;
+}
+
+.submit-btn{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--navy),
+        var(--red)
+    );
+
+    color:white;
+
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.submit-btn:hover{
+    transform:translateY(-3px);
+}
+
+.success{
+    display:none;
+    margin-top:20px;
+    background:#DCFCE7;
+    color:#166534;
+    padding:16px;
+    border-radius:12px;
+}
+
+.error{
+    display:none;
+    margin-top:20px;
+    background:#FEE2E2;
+    color:#991B1B;
+    padding:16px;
+    border-radius:12px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#061427;
+    color:white;
+    padding:70px 0;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:50px;
+}
+
+.footer-grid h3{
+    margin-bottom:20px;
+}
+
+.footer-grid p{
+    color:#cbd5e1;
+    line-height:2;
+}
+
+.footer-grid a{
+    color:#cbd5e1;
+    text-decoration:none;
+}
+
+.footer-grid a:hover{
+    color:white;
+}
+
+.copyright{
+    margin-top:50px;
+    padding-top:25px;
+    border-top:1px solid rgba(255,255,255,.1);
+    text-align:center;
+    color:#94a3b8;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media(max-width:992px){
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .nav-right{
+        position:absolute;
+        top:100%;
+        right:0;
+        width:100%;
+        background:white;
+        flex-direction:column;
+        align-items:flex-start;
+        padding:25px;
+        gap:25px;
+        display:none;
+        box-shadow:0 10px 30px rgba(0,0,0,.08);
+    }
+
+    .nav-right.active{
+        display:flex;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        width:100%;
+        align-items:flex-start;
+        gap:20px;
+    }
+
+    .nav-links a{
+        width:100%;
+        padding-bottom:10px;
+        border-bottom:1px solid #eee;
+    }
+
+    .nav-btn{
+        width:100%;
+        text-align:center;
+    }
+
+    .register-box{
+        grid-template-columns:1fr;
+    }
+
+    .left-side{
+        padding:50px 35px;
+    }
+
+    .left-side h1{
+        font-size:42px;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .register-section{
+        padding:120px 0 70px;
+    }
+
+    .right-side{
+        padding:40px 25px;
+    }
+
+    .form-grid{
+        grid-template-columns:1fr;
+    }
+
+    .form-group.full{
+        grid-column:span 1;
+    }
+
+    .left-side h1{
+        font-size:34px;
+    }
+
+    .right-side h2{
+        font-size:32px;
+    }
+
+    .logo img{
+        width:50px;
+        height:50px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+
+    <nav class="navbar">
+
+        <div class="container nav-inner">
+
+            <div class="logo">
+                <img src="images/logo-sbaw.png" alt="Logo">
+            </div>
+
+            <div class="menu-toggle" id="menuToggle">
+                ☰
+            </div>
+
+            <div class="nav-right" id="navMenu">
+
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="#">Membership</a>
+                    <a href="#">Events</a>
+                    <a href="team.html">Our Team</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="regform.html">Register</a>
+                </div>
+
+                <a href="#" class="nav-btn">
+                    Join Alliance
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- =========================
+         REGISTER SECTION
+    ========================== -->
+
+    <section class="register-section">
+
+        <div class="container">
+
+            <div class="register-box">
+
+                <!-- LEFT SIDE -->
+
+                <div class="left-side">
+
+                    <h1>
+                        Join The Alliance
+                    </h1>
+
+                    <p>
+                        Become part of a growing business community.
+                        Connect with entrepreneurs, professionals,
+                        and leaders across Washington.
+                    </p>
+
+                    <ul>
+                        <li>✔ Business Networking</li>
+                        <li>✔ Community Support</li>
+                        <li>✔ Workshops & Events</li>
+                        <li>✔ Business Opportunities</li>
+                        <li>✔ Leadership Programs</li>
+                    </ul>
+
+                </div>
+
+                <!-- RIGHT SIDE -->
+
+                <div class="right-side">
+
+                    <h2>Create Account</h2>
+
+                    <p>
+                        Fill in your details to become a member.
+                    </p>
+
+                    <form id="registerForm">
+
+                        <div class="form-grid">
+
+                            <div class="form-group">
+                                <label>First Name</label>
+                                <input type="text" id="firstName" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Last Name</label>
+                                <input type="text" id="lastName" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" id="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Password</label>
+                                <input type="password" id="password" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Contact Number</label>
+                                <input type="text" id="contact">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Category</label>
+
+                                <select id="category">
+
+                                    <option>Business Owner</option>
+                                    <option>Entrepreneur</option>
+                                    <option>Startup Founder</option>
+                                    <option>Community Member</option>
+
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Country</label>
+
+                                <select id="country">
+                                    <option>Select Country</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>State</label>
+
+                                <select id="state">
+                                    <option>Select State</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>City</label>
+
+                                <select id="city">
+                                    <option>Select City</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Pincode</label>
+                                <input type="text" id="pincode">
+                            </div>
+
+                            <div class="form-group full">
+                                <label>Occupation</label>
+                                <input type="text" id="occupation">
+                            </div>
+
+                            <div class="form-group full">
+
+                                <div class="checkbox-group">
+
+                                    <input type="checkbox" id="showNumber">
+
+                                    <label for="showNumber">
+                                        Show My Number Publicly
+                                    </label>
+
+                                </div>
+
+                            </div>
+
+                            <div class="form-group full">
+
+                                <button type="submit" class="submit-btn">
+                                    Register Now
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                    <div class="success" id="successBox">
+                        Member Registered Successfully!
+                    </div>
+
+                    <div class="error" id="errorBox">
+                        Something went wrong!
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div>
+
+                    <h3>
+                        South Asian Business Alliance
+                    </h3>
+
+                    <p>
+                        Connecting entrepreneurs,
+                        professionals and business leaders
+                        through networking, education,
+                        and community support.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        Quick Links
+                    </h3>
+
+                    <p>
+                        <a href="index.html">Home</a>
+                    </p>
+
+                    <p>
+                        <a href="about.html">About</a>
+                    </p>
+
+                    <p>
+                        <a href="team.html">Our Team</a>
+                    </p>
+
+                    <p>
+                        <a href="contact.html">Contact</a>
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        Contact Info
+                    </h3>
+
+                    <p>Email: info@example.com</p>
+                    <p>Phone: +1 234 567 890</p>
+                    <p>Washington, USA</p>
+
+                </div>
+
+            </div>
+
+            <div class="copyright">
+                © 2026 South Asian Business Alliance.
+                All Rights Reserved.
+            </div>
+
+        </div>
+
+    </footer>
+
+  
+
+
+
+
+
+<!-- FIREBASE -->
+
+<script type="module">
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+
+import {
+  getAuth,
+  createUserWithEmailAndPassword
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+import {
+  getFirestore,
+  collection,
+  addDoc,
+  serverTimestamp
+} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+/* FIREBASE CONFIG */
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAlPR_W-foQYBSsGJYPpq34HfO-p8oJjug",
+  authDomain: "washingtoncommunity-dc758.firebaseapp.com",
+  projectId: "washingtoncommunity-dc758",
+  storageBucket: "washingtoncommunity-dc758.firebasestorage.app",
+  messagingSenderId: "472155036483",
+  appId: "1:472155036483:web:d83d6cd951f043a318edf6"
+};
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+/* ELEMENTS */
+
+const countrySelect = document.getElementById("country");
+const stateSelect = document.getElementById("state");
+const citySelect = document.getElementById("city");
+
+const registerForm = document.getElementById("registerForm");
+
+/* LOAD COUNTRIES */
+
+async function loadCountries() {
+
+  try {
+
+    const response = await fetch(
+      "https://countriesnow.space/api/v0.1/countries/positions"
+    );
+
+    const result = await response.json();
+
+    countrySelect.innerHTML =
+      '<option value="">Select Country</option>';
+
+    result.data.forEach(country => {
+
+      const option = document.createElement("option");
+
+      option.value = country.name;
+      option.textContent = country.name;
+
+      countrySelect.appendChild(option);
+
+    });
+
+  } catch (error) {
+
+    console.error("Country Error:", error);
+
+  }
+
+}
+
+/* COUNTRY CHANGE */
+
+countrySelect.addEventListener("change", async () => {
+
+  stateSelect.innerHTML =
+    '<option value="">Select State</option>';
+
+  citySelect.innerHTML =
+    '<option value="">Select City</option>';
+
+  if (!countrySelect.value) return;
+
+  try {
+
+    const response = await fetch(
+      "https://countriesnow.space/api/v0.1/countries/states",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          country: countrySelect.value
+        })
+      }
+    );
+
+    const result = await response.json();
+
+    if (result.data?.states) {
+
+      result.data.states.forEach(state => {
+
+        const option = document.createElement("option");
+
+        option.value = state.name;
+        option.textContent = state.name;
+
+        stateSelect.appendChild(option);
+
+      });
+
+    }
+
+  } catch (error) {
+
+    console.error("State Error:", error);
+
+  }
+
+});
+
+/* STATE CHANGE */
+
+stateSelect.addEventListener("change", async () => {
+
+  citySelect.innerHTML =
+    '<option value="">Select City</option>';
+
+  if (!stateSelect.value) return;
+
+  try {
+
+    const response = await fetch(
+      "https://countriesnow.space/api/v0.1/countries/state/cities",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          country: countrySelect.value,
+          state: stateSelect.value
+        })
+      }
+    );
+
+    const result = await response.json();
+
+    if (result.data) {
+
+      result.data.forEach(city => {
+
+        const option = document.createElement("option");
+
+        option.value = city;
+        option.textContent = city;
+
+        citySelect.appendChild(option);
+
+      });
+
+    }
+
+  } catch (error) {
+
+    console.error("City Error:", error);
+
+  }
+
+});
+
+/* REGISTER */
+
+registerForm.addEventListener("submit", async (e) => {
+
+  e.preventDefault();
+
+  try {
+
+    const firstName =
+      document.getElementById("firstName").value;
+
+    const lastName =
+      document.getElementById("lastName").value;
+
+    const email =
+      document.getElementById("email").value;
+
+    const password =
+      document.getElementById("password").value;
+
+    const contact =
+      document.getElementById("contact").value;
+
+    const category =
+      document.getElementById("category").value;
+
+    const country =
+      document.getElementById("country").value;
+
+    const state =
+      document.getElementById("state").value;
+
+    const city =
+      document.getElementById("city").value;
+
+    const pincode =
+      document.getElementById("pincode").value;
+
+    const occupation =
+      document.getElementById("occupation").value;
+
+    const showNumber =
+      document.getElementById("showNumber").checked;
+
+    const userCredential =
+      await createUserWithEmailAndPassword(
+        auth,
+        email,
+        password
+      );
+
+    const user = userCredential.user;
+
+    await addDoc(collection(db, "members"), {
+
+      uid: user.uid,
+
+      firstName,
+      lastName,
+      email,
+      contact,
+      category,
+      country,
+      state,
+      city,
+      pincode,
+      occupation,
+      showNumber,
+
+      createdAt: serverTimestamp()
+
+    });
+
+    document.getElementById("successBox").style.display =
+      "block";
+
+    document.getElementById("errorBox").style.display =
+      "none";
+
+    registerForm.reset();
+
+  } catch (error) {
+
+    console.error(error);
+
+    document.getElementById("errorBox").style.display =
+      "block";
+
+    document.getElementById("errorBox").textContent =
+      error.message;
+
+  }
+
+});
+
+/* START */
+
+loadCountries();
+
+</script>
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+
+menuToggle.addEventListener("click", () => {
+  navMenu.classList.toggle("active");
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navMenu.classList.remove("active");
+  });
+});
+</script>
+
+
+</body>
+</html>
